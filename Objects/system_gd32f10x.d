@@ -1,0 +1,9 @@
+.\objects\system_gd32f10x.o: RTE\Device\GD32F103C8\system_gd32f10x.c
+.\objects\system_gd32f10x.o: C:\Keil_v5\ARM\PACK\GigaDevice\GD32F10x_DFP\2.0.3\Device\Include\gd32f10x.h
+.\objects\system_gd32f10x.o: .\start\core_cm3.h
+.\objects\system_gd32f10x.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\system_gd32f10x.o: C:\Keil_v5\ARM\PACK\GigaDevice\GD32F10x_DFP\2.0.3\Device\Include\system_gd32f10x.h
+.\objects\system_gd32f10x.o: C:\Keil_v5\ARM\PACK\GigaDevice\GD32F10x_DFP\2.0.3\Device\Include\gd32f10x_libopt.h
+.\objects\system_gd32f10x.o: .\RTE\_Target_1\RTE_Components.h
+.\objects\system_gd32f10x.o: C:\Keil_v5\ARM\PACK\GigaDevice\GD32F10x_DFP\2.0.3\Device\Firmware\Peripherals\inc\gd32f10x_rcu.h
+.\objects\system_gd32f10x.o: C:\Keil_v5\ARM\PACK\GigaDevice\GD32F10x_DFP\2.0.3\Device\Include\gd32f10x.h
